@@ -1,8 +1,8 @@
 {
-  "name": "dalle-mcp-server",
+  "name": "@iflow-mcp/dalle-mcp",
   "version": "1.0.0",
   "description": "MCP server for generating images using OpenAI's DALL-E API",
-  "private": true,
+  
   "type": "module",
   "bin": {
     "dalle-mcp-server": "./build/index.js"
